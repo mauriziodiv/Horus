@@ -526,7 +526,7 @@ bool BVH::createNodes(std::vector<Treelet>& treelets)
 		for (Treelet& treelet : treelets)
 		{
 			//createLBVH(treelet, mask);
-			std::vector<MortonPrimitive*> mortonPrimitives = treelet.getPrimitives();
+			std::vector<MortonPrimitive*>& mortonPrimitives = treelet.getPrimitives();
 
 			int32_t end = mortonPrimitives.size();
 
