@@ -144,9 +144,9 @@ private:
 
 	bool treeletSearch(std::vector<MortonPrimitive>& mortonPrimitives);
 
-	BVHNode* createLBVH(std::vector<MortonPrimitive*> mortonPrimitive, int32_t begin, int32_t end, uint32_t mask, BVHNode* nodes, int32_t& nodeIndex);
+	BVHNode* createLBVH(std::vector<MortonPrimitive*>& mortonPrimitive, int32_t begin, int32_t end, uint32_t mask, BVHNode* nodes, int32_t& nodeIndex);
 
-	uint32_t binarySearch(std::vector<MortonPrimitive*> mortonPrimitives, int32_t begin, int32_t end, uint32_t mask);
+	uint32_t binarySearch(std::vector<MortonPrimitive*>& mortonPrimitives, int32_t begin, int32_t end, uint32_t mask);
 
 	bool createNodes(std::vector<Treelet>& treelets);
 

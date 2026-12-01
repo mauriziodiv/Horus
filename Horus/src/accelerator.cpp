@@ -209,7 +209,7 @@ bool BVH::treeletSearch(std::vector<MortonPrimitive>& mortonPrimitives)
 }
 
 // Performs a binary search on the Morton primitives to find the split point based on the specified mask. Returns the index of the split point.
-uint32_t BVH::binarySearch(std::vector<MortonPrimitive*> mortonPrimitives, int32_t begin, int32_t end, uint32_t mask)
+uint32_t BVH::binarySearch(std::vector<MortonPrimitive*>& mortonPrimitives, int32_t begin, int32_t end, uint32_t mask)
 {
 	int32_t mid = static_cast<int>(begin + (end - begin) / 2);
 
@@ -229,7 +229,7 @@ uint32_t BVH::binarySearch(std::vector<MortonPrimitive*> mortonPrimitives, int32
 }
 
 
-BVHNode* BVH::createLBVH(std::vector<MortonPrimitive*> mortonPrimitives, int32_t begin, int32_t end, uint32_t mask, BVHNode* nodes, int32_t& nodeIndex)
+BVHNode* BVH::createLBVH(std::vector<MortonPrimitive*>& mortonPrimitives, int32_t begin, int32_t end, uint32_t mask, BVHNode* nodes, int32_t& nodeIndex)
 {
 	if (mask == 0 || end - begin == 1)
 	{
